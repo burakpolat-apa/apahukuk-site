@@ -1,2 +1,7 @@
-/bakim.html  /bakim.html  200
-/*           /bakim.html  302!
+/hizmetlerimiz.html  /#hizmetlerimiz  301!
+/ekibimiz.html       /#ekibimiz       301!
+/duyurular.html      /#duyurular      301!
+/yayinlar.html       /#yayinlar       301!
+/sss.html            /#sss            301!
+/iletisim.html       /#iletisim       301!
+/bakim.html          /                302!
